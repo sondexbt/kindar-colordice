@@ -1,0 +1,115 @@
+<div id="devPanel" class="dev-panel">
+    <div class="dev-header">
+      <h4>BONGO ADMIN CONTROLS</h4>
+      <button class="dev-close-btn" onclick="closeDevPanel()">×</button>
+    </div>
+    <div class="dev-body">
+      <div class="dev-section">
+        <h5>Rig Next Roll (1-6 Dice)</h5>
+        <p class="dev-desc">Select forced colors. Leave as "Random" to roll normally.</p>
+        <div class="dev-dice-rig-grid">
+          <div class="dev-rig-group">
+            <label>Dice 1:</label>
+            <select id="rigDice-0" class="dev-select">
+              <option value="none">Random</option>
+              <option value="red">Red</option>
+              <option value="orange">Orange</option>
+              <option value="yellow">Yellow</option>
+              <option value="green">Green</option>
+              <option value="blue">Blue</option>
+              <option value="purple">Purple</option>
+            </select>
+          </div>
+          <div class="dev-rig-group">
+            <label>Dice 2:</label>
+            <select id="rigDice-1" class="dev-select">
+              <option value="none">Random</option>
+              <option value="red">Red</option>
+              <option value="orange">Orange</option>
+              <option value="yellow">Yellow</option>
+              <option value="green">Green</option>
+              <option value="blue">Blue</option>
+              <option value="purple">Purple</option>
+            </select>
+          </div>
+          <div class="dev-rig-group">
+            <label>Dice 3:</label>
+            <select id="rigDice-2" class="dev-select">
+              <option value="none">Random</option>
+              <option value="red">Red</option>
+              <option value="orange">Orange</option>
+              <option value="yellow">Yellow</option>
+              <option value="green">Green</option>
+              <option value="blue">Blue</option>
+              <option value="purple">Purple</option>
+            </select>
+          </div>
+          <div class="dev-rig-group">
+            <label>Dice 4:</label>
+            <select id="rigDice-3" class="dev-select">
+              <option value="none">Random</option>
+              <option value="red">Red</option>
+              <option value="orange">Orange</option>
+              <option value="yellow">Yellow</option>
+              <option value="green">Green</option>
+              <option value="blue">Blue</option>
+              <option value="purple">Purple</option>
+            </select>
+          </div>
+          <div class="dev-rig-group">
+            <label>Dice 5:</label>
+            <select id="rigDice-4" class="dev-select">
+              <option value="none">Random</option>
+              <option value="red">Red</option>
+              <option value="orange">Orange</option>
+              <option value="yellow">Yellow</option>
+              <option value="green">Green</option>
+              <option value="blue">Blue</option>
+              <option value="purple">Purple</option>
+            </select>
+          </div>
+          <div class="dev-rig-group">
+            <label>Dice 6:</label>
+            <select id="rigDice-5" class="dev-select">
+              <option value="none">Random</option>
+              <option value="red">Red</option>
+              <option value="orange">Orange</option>
+              <option value="yellow">Yellow</option>
+              <option value="green">Green</option>
+              <option value="blue">Blue</option>
+              <option value="purple">Purple</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      
+      <div class="dev-section">
+        <h5>Dice Pool Restriction</h5>
+        <p class="dev-desc">Uncheck colors to exclude them from random generation.</p>
+        <div class="dev-pool-checkboxes">
+          <label><input type="checkbox" id="pool-red" checked> Red</label>
+          <label><input type="checkbox" id="pool-orange" checked> Orange</label>
+          <label><input type="checkbox" id="pool-yellow" checked> Yellow</label>
+          <label><input type="checkbox" id="pool-green" checked> Green</label>
+          <label><input type="checkbox" id="pool-blue" checked> Blue</label>
+          <label><input type="checkbox" id="pool-purple" checked> Purple</label>
+        </div>
+      </div>
+
+      <div class="dev-actions">
+        <button class="dev-btn dev-btn-clear" onclick="clearDevRig()">Clear Rigging</button>
+        <button class="dev-btn dev-btn-close" onclick="closeDevPanel()">Close Panel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Audio Nodes (For fallbacks) -->
+  <audio id="introSound" src="intro.mp3" preload="auto"></audio>
+
+  <!-- OBS Streamer Dock (fixed on bottom left, styled small for cropping) -->
+  <div class="obs-streamer-dock" id="obsStreamerDock">
+    <div class="dock-header">STREAMER DOCK</div>
+    <div class="color-toggles-grid compact-toggles" id="colorTogglesGrid">
+      <!-- Toggle buttons will be generated by script.js -->
+    </div>
+  </div>

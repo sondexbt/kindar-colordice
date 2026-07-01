@@ -1,0 +1,22 @@
+function closeDevPanel() {
+  const panel = document.getElementById("devPanel");
+  panel.classList.remove("show");
+}
+
+function openDevPanel() {
+  const panel = document.getElementById("devPanel");
+  panel.classList.add("show");
+  showToast("Streamer Controls Opened!");
+}
+
+function clearDevRig() {
+  for (let i = 0; i < 6; i++) {
+    const select = document.getElementById("rigDice-" + i);
+    if (select) select.value = "none";
+  }
+
+function getRiggedColor(index) {
+  const select = document.getElementById("rigDice-" + index);
+  if (select && select.value !== "none") {
+    return select.value;
+  }
